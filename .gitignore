@@ -1,0 +1,5 @@
+android-sample/.gradle/
+android-sample/build/
+android-sample/app/build/
+android-sample/local.properties
+*.apk
